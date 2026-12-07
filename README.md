@@ -1,6 +1,6 @@
 <div align="center">
 
-# Eugine Nyariki 👋
+# Eugine Nyariki 
 
 **IT Consultant · Full-Stack Developer · Cybersecurity & Network Engineer**
 
